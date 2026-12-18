@@ -1,0 +1,4 @@
+__pycache__/
+actions_log.jsonl
+.venv/
+.env
